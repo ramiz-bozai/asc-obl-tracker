@@ -2,7 +2,7 @@
 
 Databricks App that replaces the per-facility Excel/VBA "ASC/OBL tracker". Facilities record when a clinic enters
 ASC or OBL mode, exceptions against the default schedule are explained and escalated, and a permissioned daily
-sign-off closes the day. See [docs/DESIGN_PLAN.md](docs/DESIGN_PLAN.md) for the customer-facing design.
+sign-off closes the day. See the design plan (kept outside this repo) for the customer-facing design.
 
 - **Front end:** React + TypeScript (Vite), custom CSS, no UI framework
 - **Back end:** FastAPI

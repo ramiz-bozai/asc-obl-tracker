@@ -20,3 +20,6 @@ npm-debug.log*
 
 # Databricks
 .databricks/
+
+# Customer-facing design plan (kept local, not shared in this repo)
+docs/DESIGN_PLAN.md
