@@ -1,0 +1,41 @@
+id|action|scheduled|previous|message|popup|exception_prompt|email|db_writes
+1|OBL-BEG|OBL|none|none|none|none|none|OBL-BEG
+2|OBL-BEG|OBL|OBL-BEG|Clinic is already in OBL mode, no action taken.|vbOKOnly|pleaseAbort|none|none
+3|OBL-BEG|OBL|OBL-END|none|none|none|none|OBL-BEG
+4|OBL-BEG|OBL|ASC-BEG|Clinic is currently in ASC mode. You must click ASC End before switching modes.|vbOKOnly|pleaseAbort|none|none
+5|OBL-BEG|OBL|ASC-END|none|none|none|none|OBL-BEG
+6|OBL-BEG|ASC|none|Clinic is scheduled to be in ASC mode. To operate in OBL mode, click OK to explain why this is occurring. Management will be notified. Otherwise click Cancel now.|vbOKCancel|Explain why switching to OBL mode when scheduled to be in ASC mode, then click OK.|Yes|OBL-BEG
+7|OBL-BEG|ASC|OBL-BEG|Clinic is already in OBL mode, no action will be taken.|vbOKOnly|pleaseAbort|none|none
+8|OBL-BEG|ASC|OBL-END|Clinic is scheduled to be in ASC mode. To operate in OBL mode, click OK to explain why this is occurring. Management will be notified. Otherwise click Cancel now.|vbOKCancel|Explain why switching to OBL mode when scheduled to be in ASC mode, then click OK.|Yes|OBL-BEG
+9|OBL-BEG|ASC|ASC-BEG|Clinic is currently in ASC mode. You must click ASC End before switching to OBL Begin Mode.|vbOKOnly|pleaseAbort|none|none
+10|OBL-BEG|ASC|ASC-END|Clinic is scheduled to be in ASC mode. To operate in OBL mode, click OK to explain why this is occurring. Management will be notified. Otherwise click Cancel now.|vbOKCancel|Explain why switching to OBL mode when scheduled to be in ASC mode, then click OK.|Yes|OBL-BEG
+11|OBL-END|OBL|none|Clinic has not been recorded to be in OBL or ASC mode. If you click OK the system will record the clinic as being in OBL mode since {sinceASC}, otherwise click Cancel now.|vbOKCancel|none|none|OBL-BEG & OBL-END
+12|OBL-END|OBL|OBL-BEG|none|vbOKOnly|none|none|OBL-END
+13|OBL-END|OBL|OBL-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+14|OBL-END|OBL|ASC-BEG|Clinic is currently in ASC mode. You must click ASC End before switching modes.|vbOKOnly|pleaseAbort|none|none
+15|OBL-END|OBL|ASC-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+16|OBL-END|ASC|none|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+17|OBL-END|ASC|OBL-BEG|Clinic is operating in OBL mode during the ASC schedule. Prepare to explain.|vbOKOnly|Explain why clinic is operating as an OBL during the ASC Schedule, then click OK.|Yes|OBL-END
+18|OBL-END|ASC|OBL-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+19|OBL-END|ASC|ASC-BEG|Clinic is currently in ASC mode. You must click ASC End before switching to OBL Begin Mode.|vbOKOnly|pleaseAbort|none|none
+20|OBL-END|ASC|ASC-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+21|ASC-BEG|OBL|none|none|none|none|none|ASC-BEG
+22|ASC-BEG|OBL|OBL-BEG|Clinic is currently in OBL mode. You must click OBL End before switching modes.|vbOKOnly|pleaseAbort|none|none
+23|ASC-BEG|OBL|OBL-END|none|none|none|none|ASC-BEG
+24|ASC-BEG|OBL|ASC-BEG|Clinic is already in ASC mode, no action taken.|vbOKOnly|pleaseAbort|none|none
+25|ASC-BEG|OBL|ASC-END|none|none|none|none|ASC-BEG
+26|ASC-BEG|ASC|none|none|none|none|none|ASC-BEG
+27|ASC-BEG|ASC|OBL-BEG|Clinic is currently in OBL mode. You must click OBL End before switching modes.|vbOKOnly|pleaseAbort|none|none
+28|ASC-BEG|ASC|OBL-END|none|none|none|none|ASC-BEG
+29|ASC-BEG|ASC|ASC-BEG|Clinic is already in ASC mode, no action taken.|vbOKOnly|pleaseAbort|none|none
+30|ASC-BEG|ASC|ASC-END|none|none|none|none|ASC-BEG
+31|ASC-END|OBL|none|Clinic has not been recorded to be in OBL or ASC mode. If you click OK the system will record the clinic as being in ASC mode since {begASC}, otherwise click Cancel now.|vbOKCancel|none|none|ASC-BEG & ASC-END
+32|ASC-END|OBL|OBL-BEG|Clinic is currently in OBL mode. You must click OBL End before switching modes.|vbOKOnly|pleaseAbort|none|none
+33|ASC-END|OBL|OBL-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+34|ASC-END|OBL|ASC-BEG|none|none|none|none|ASC-END
+35|ASC-END|OBL|ASC-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+36|ASC-END|ASC|none|Clinic has not been recorded to be in OBL or ASC mode. If you click OK the system will record the clinic as being in ASC mode since {begASC}, otherwise click Cancel now.|vbOKCancel|none|none|ASC-BEG & ASC-END
+37|ASC-END|ASC|OBL-BEG|Clinic is currently in OBL mode. You must click OBL End before switching to ASC Mode.|vbOKOnly|pleaseAbort|none|none
+38|ASC-END|ASC|OBL-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none
+39|ASC-END|ASC|ASC-BEG|none|none|none|none|ASC-END
+40|ASC-END|ASC|ASC-END|Clinic is not currently recorded to be in OBL or ASC mode. No action will be taken.|vbOKOnly|pleaseAbort|none|none

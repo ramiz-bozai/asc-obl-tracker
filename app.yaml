@@ -1,0 +1,27 @@
+command:
+  - python
+  - -m
+  - uvicorn
+  - app:app
+  - --host
+  - 0.0.0.0
+  - --port
+  - "8000"
+
+env:
+  # Lakebase Postgres is the operational store. PGHOST, PGPORT, PGDATABASE and PGUSER come from the
+  # "lakebase" database resource; the endpoint name is needed to mint OAuth tokens.
+  - name: STORE
+    value: lakebase
+  - name: LAKEBASE_ENDPOINT
+    value: projects/asc-obl-tracker/branches/production/endpoints/primary
+  # SQL warehouse (Delta store only, STORE=sql). Kept as a fallback.
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: CONFIG_CATALOG
+    value: asc_obl_config
+  - name: OPS_CATALOG
+    value: asc_obl_ops
+  # Demo mode shows the persona switcher, demo clock and "reset day". Set to "false" in production.
+  - name: DEMO_MODE
+    value: "true"
